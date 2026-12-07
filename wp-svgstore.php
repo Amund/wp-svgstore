@@ -4,7 +4,7 @@
  * Plugin Name: Svgstore
  * Description:       Compile a collection of SVG files in a single file, and inject it in the footer of the page to use them anywhere.
  * Requires at least: 6.1
- * Requires PHP:      8.1
+ * Requires PHP:      8.0
  * Author:            Dimitri Avenel
  * License:           MIT
  */

@@ -5,6 +5,6 @@
     "homepage": "https://github.com/Amund/wp-svgstore",
     "license": "MIT",
     "require": {
-        "php": ">=8.1"
+        "php": ">=8.0"
     }
 }
